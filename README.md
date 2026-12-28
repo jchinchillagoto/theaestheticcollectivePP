@@ -49,6 +49,18 @@ All other use case categories exclude text messaging originator opt-in data and 
 
 SMS opt-in data and consent will not be sold, transferred, or shared with third parties or affiliates for their own marketing or promotional purposes.
 
+Consumer Data Sharing
+We do not sell consumer data or share it for marketing purposes.
+
+Limited Use and Transfer of Consumer Data
+Your data will not be transferred to external organizations except when strictly necessary to provide the messaging service or when required by law.
+
+Service Provider Restrictions
+Any service providers handling consumer data are contractually prohibited from using it for any purpose other than the authorized service. Service providers are required to protect personal data and use it only for authorized purposes.
+
+Safeguards
+We maintain safeguards designed to protect personal data against unauthorized access, use, or disclosure.
+
 Patient Privacy and Sensitive Health Information
 
 Speer Health and Wellness is committed to protecting patient confidentiality and handling personal and health-related information in accordance with applicable privacy laws, including the Health Insurance Portability and Accountability Act (HIPAA), where applicable.
