@@ -61,6 +61,14 @@ Any service providers handling consumer data are contractually prohibited from u
 Safeguards
 We maintain safeguards designed to protect personal data against unauthorized access, use, or disclosure.
 
+Data Transfers and Sharing
+We limit consumer data transfers to only those that are essential for SMS delivery and those required for legal compliance.
+
+Consumer data may be shared only with vendors that are necessary to deliver SMS messages.
+Consumer data may be disclosed when required to comply with applicable laws, regulations, or legal processes.
+Your data will not be transferred to external organizations for any other purpose.
+We do not permit broader transfer or sharing of consumer data beyond what is necessary for SMS delivery or legal compliance.
+
 Patient Privacy and Sensitive Health Information
 
 Speer Health and Wellness is committed to protecting patient confidentiality and handling personal and health-related information in accordance with applicable privacy laws, including the Health Insurance Portability and Accountability Act (HIPAA), where applicable.
